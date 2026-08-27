@@ -1,3 +1,3 @@
 **Contributors**
 
-![contributors](https://badges.pufler.dev/contributors/sebastian-gregoricchio/CUTEmake?size=60&padding=5&bots=true)
+[![contributors](https://contrib.rocks/image?repo=sebastian-gregoricchio/CUTEmake)](https://sebastian-gregoricchio.github.io/)
